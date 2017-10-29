@@ -1,6 +1,6 @@
 This is project template for Django Framework, which helps easily create new project with `django-environ` included.
 
-# Create a project
+## Create a project
 
 To create a project please use following command:
 
